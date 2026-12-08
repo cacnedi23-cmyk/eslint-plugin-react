@@ -1,4 +1,4 @@
-# `eslint-plugin-react` <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
+ # `eslint-plugin-react` <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
 
 ===================
 
